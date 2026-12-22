@@ -1,0 +1,25 @@
+# Godot 4+ : cache d'import et données éditeur (régénérés automatiquement)
+.godot/
+/android/
+
+# Traductions importées (générées depuis les CSV)
+*.translation
+
+# Binaires du moteur posés à la racine (trop volumineux pour git)
+/Godot_v*.exe
+/Godot_v*.zip
+
+# Fichiers de travail locaux (assistant IA, MCP avec chemins propres au poste) : non publiés
+/CLAUDE.md
+/CLAUDE.local.md
+/.mcp.json
+/.claude/
+
+# Sorties d'export
+/build/
+/export/
+
+# Système
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,528 @@
+{
+  "version": 1,
+  "missions": [
+    {
+      "id": "target_practice",
+      "title_en": "1. Target Practice",
+      "title_fr": "1. Exercice de tir",
+      "area_en": "Training range, North Atlantic",
+      "area_fr": "Zone d'entraînement, Atlantique Nord",
+      "orders_en": [
+        "Two old merchant hulks are steaming slowly through the",
+        "training range. No escorts, no threats.",
+        "Find them on sonar, work out a firing solution and sink",
+        "them with Mk48 torpedoes or Harpoon missiles.",
+        "Tip: come to periscope depth (60 ft) to identify them."
+      ],
+      "orders_fr": [
+        "Deux vieux cargos désarmés avancent lentement dans la",
+        "zone d'entraînement. Aucune escorte, aucune menace.",
+        "Trouvez-les au sonar, calculez une solution de tir et",
+        "coulez-les avec des torpilles Mk48 ou des missiles Harpoon.",
+        "Astuce : remontez à l'immersion périscopique (60 pieds)."
+      ],
+      "objective_en": "Sink both merchant hulks",
+      "objective_fr": "Couler les deux cargos",
+      "goal_kind": "Freighter",
+      "goal_count": 2,
+      "radio_flashes": [
+        {
+          "id": "tp_intel_1",
+          "trigger": "time",
+          "time": 45.0,
+          "title_en": "RANGE CONTROL",
+          "title_fr": "CONTRÔLE ZONE",
+          "body_en": "Two target hulks steaming slow north of your datum. Use passive sonar or come to 60 ft for visual ID.",
+          "body_fr": "Deux cargos cibles font route lente au nord de votre point. Utilisez le sonar passif ou remontez à 60 pieds pour identification visuelle."
+        },
+        {
+          "id": "tp_half_1",
+          "trigger": "half_goal",
+          "title_en": "EXERCISE OBSERVER",
+          "title_fr": "OBSERVATEUR EXERCICE",
+          "body_en": "First target hulk confirmed sunk. Engage remaining merchant target.",
+          "body_fr": "Première cible confirmée coulée. Engagez le second cargo."
+        }
+      ],
+      "vessels": [
+        {
+          "kind": "Freighter",
+          "x": 3.0,
+          "y": 8.0,
+          "heading": 90.0,
+          "speed": 5.0,
+          "depth": 0.0
+        },
+        {
+          "kind": "Freighter",
+          "x": -4.0,
+          "y": 10.0,
+          "heading": 260.0,
+          "speed": 4.0,
+          "depth": 0.0
+        }
+      ]
+    },
+    {
+      "id": "convoy_raid",
+      "title_en": "2. Convoy Raid",
+      "title_fr": "2. Attaque de convoi",
+      "area_en": "Norwegian Sea",
+      "area_fr": "Mer de Norvège",
+      "orders_en": [
+        "An enemy supply convoy of three merchants is heading",
+        "south-west, escorted by an anti-submarine frigate.",
+        "Sink at least two merchants and get away.",
+        "The frigate will hunt you with active sonar and torpedoes:",
+        "stay slow and quiet, use the thermal layer at 350 ft."
+      ],
+      "orders_fr": [
+        "Un convoi ennemi de trois cargos fait route au sud-ouest,",
+        "escorté par une frégate anti-sous-marine.",
+        "Coulez au moins deux cargos et échappez-vous.",
+        "La frégate vous traquera au sonar actif et à la torpille :",
+        "restez lent et discret, utilisez la thermocline à 350 pieds."
+      ],
+      "objective_en": "Sink at least 2 merchants",
+      "objective_fr": "Couler au moins 2 cargos",
+      "goal_kind": "Freighter",
+      "goal_count": 2,
+      "radio_flashes": [
+        {
+          "id": "cr_intel_1",
+          "trigger": "time",
+          "time": 60.0,
+          "title_en": "COMSUBLANT FLASH",
+          "title_fr": "FLASH COMSUBLANT",
+          "body_en": "Convoy maintaining 12 knots southwest. Stay below the 350 ft thermal layer to mask approach from the escort.",
+          "body_fr": "Convoi maintenu à 12 nœuds sud-ouest. Restez sous la thermocline à 350 pieds pour masquer votre approche à l'escorte."
+        },
+        {
+          "id": "cr_scope_1",
+          "trigger": "periscope",
+          "title_en": "SATRECON BURST",
+          "title_fr": "RAFALE SATELLITE",
+          "body_en": "Escort frigate positioned 2 nm ahead of convoy axis. Keep periscope exposure brief.",
+          "body_fr": "Frégate d'escorte positionnée à 2 MN en avant de l'axe du convoi. Limitez l'exposition du périscope."
+        },
+        {
+          "id": "cr_half_1",
+          "trigger": "half_goal",
+          "title_en": "ELINT ALERT",
+          "title_fr": "ALERTE ELINT",
+          "body_en": "First merchant down. Expect aggressive active sonar sweeps from escort frigate.",
+          "body_fr": "Premier cargo touché et coulé. Attendez-vous à des recherches au sonar actif de la frégate."
+        }
+      ],
+      "vessels": [
+        {
+          "kind": "Freighter",
+          "x": 6.0,
+          "y": 16.0,
+          "heading": 235.0,
+          "speed": 12.0,
+          "cruise_speed": 12.0,
+          "depth": 0.0
+        },
+        {
+          "kind": "Freighter",
+          "x": 7.2,
+          "y": 16.4,
+          "heading": 235.0,
+          "speed": 12.0,
+          "depth": 0.0
+        },
+        {
+          "kind": "Freighter",
+          "x": 6.6,
+          "y": 17.4,
+          "heading": 235.0,
+          "speed": 12.0,
+          "depth": 0.0
+        },
+        {
+          "kind": "Frigate",
+          "x": 4.6,
+          "y": 14.6,
+          "heading": 235.0,
+          "speed": 14.0,
+          "depth": 0.0,
+          "leader_index": 1,
+          "offset": [0.0, 2.0]
+        }
+      ]
+    },
+    {
+      "id": "hunter_killer",
+      "title_en": "3. Hunter-Killer",
+      "title_fr": "3. Chasseur-tueur",
+      "area_en": "Barents Sea",
+      "area_fr": "Mer de Barents",
+      "orders_en": [
+        "An Alfa-class attack submarine is patrolling the area,",
+        "supported by a frigate. The Alfa is very fast and deep",
+        "diving but noisy at speed.",
+        "Find and destroy the Alfa. It will shoot back, and it",
+        "carries noisemakers: keep your torpedo on the wire."
+      ],
+      "orders_fr": [
+        "Un sous-marin d'attaque de classe Alfa patrouille la zone,",
+        "appuyé par une frégate. L'Alfa est très rapide et plonge",
+        "très profond, mais il est bruyant à grande vitesse.",
+        "Trouvez et détruisez l'Alfa. Il ripostera et emporte des",
+        "leurres : gardez votre torpille filoguidée."
+      ],
+      "objective_en": "Sink the Alfa submarine",
+      "objective_fr": "Couler le sous-marin Alfa",
+      "goal_kind": "Alfa",
+      "goal_count": 1,
+      "radio_flashes": [
+        {
+          "id": "hk_sosus_1",
+          "trigger": "time",
+          "time": 50.0,
+          "title_en": "SOSUS CONTACT",
+          "title_fr": "CONTACT SOSUS",
+          "body_en": "Hostile Alfa operating deep around 500 ft in northern sector. Keep wire speed under 20 knots during engagement.",
+          "body_fr": "Sous-marin Alfa détecté en immersion profonde vers 500 pieds au nord. Maintenez moins de 20 nœuds pour préserver le fil."
+        },
+        {
+          "id": "hk_scope_1",
+          "trigger": "periscope",
+          "title_en": "PATROL UPDATE",
+          "title_fr": "POINT PATROUILLE",
+          "body_en": "Surface frigate patrolling western box at 12 knots. Avoid active pinging if possible.",
+          "body_fr": "Frégate de surface en patrouille dans le secteur ouest à 12 nœuds. Évitez le sonar actif autant que possible."
+        }
+      ],
+      "vessels": [
+        {
+          "kind": "Alfa",
+          "x": 2.0,
+          "y": 14.0,
+          "heading": 180.0,
+          "speed": 10.0,
+          "cruise_speed": 10.0,
+          "depth": 500.0,
+          "waypoints": [[2.0, 6.0], [-6.0, 8.0], [-4.0, 16.0], [4.0, 15.0]]
+        },
+        {
+          "kind": "Frigate",
+          "x": -8.0,
+          "y": 10.0,
+          "heading": 90.0,
+          "speed": 12.0,
+          "cruise_speed": 12.0,
+          "depth": 0.0,
+          "waypoints": [[4.0, 10.0], [4.0, 4.0], [-8.0, 4.0], [-8.0, 10.0]]
+        }
+      ]
+    },
+    {
+      "id": "strait_ambush",
+      "title_en": "4. Strait Ambush",
+      "title_fr": "4. Embuscade dans le détroit",
+      "area_en": "GIUK Gap, Twilight",
+      "area_fr": "Passage GIUK, Crépuscule",
+      "orders_en": [
+        "A quiet Kilo-class submarine is slipping through a narrow",
+        "strait alongside neutral merchant traffic.",
+        "Watch the shoals and islands, identify contacts before firing,",
+        "and sink the Kilo without hitting neutral vessels.",
+        "Tip: use ESM and stadimeter at periscope depth."
+      ],
+      "orders_fr": [
+        "Un discret sous-marin Kilo franchit un détroit resserré",
+        "au milieu de navires marchands neutres.",
+        "Surveillez les hauts-fonds et les îles, identifiez chaque",
+        "contact avant de tirer et coulez le Kilo sans toucher les neutres.",
+        "Astuce : utilisez l'ESM et le stadimètre au périscope."
+      ],
+      "objective_en": "Sink the Kilo submarine",
+      "objective_fr": "Couler le sous-marin Kilo",
+      "goal_kind": "Kilo",
+      "goal_count": 1,
+      "environment": {
+        "clock_hours": 19.5,
+        "sea_state": 3,
+        "fog": 0.35,
+        "recommended_faction": "US_688",
+        "tags_en": ["STRAIT", "DUSK", "NEUTRALS"],
+        "tags_fr": ["DÉTROIT", "CRÉPUSCULE", "NEUTRES"],
+        "bathymetry": {
+          "preset": "strait",
+          "base_depth": 1100.0,
+          "layer_depth": 300.0,
+          "islands": [
+            {"x": -5.5, "y": 7.5, "r": 2.4, "name_en": "Bear Island", "name_fr": "Île de l'Ours"},
+            {"x": 6.2, "y": 8.0, "r": 2.3, "name_en": "East Headland", "name_fr": "Cap Est"}
+          ],
+          "seamounts": [
+            {"x": -1.5, "y": 5.5, "r": 1.3, "peak_depth": 240.0},
+            {"x": 2.0, "y": 11.0, "r": 1.4, "peak_depth": 320.0}
+          ]
+        }
+      },
+      "radio_flashes": [
+        {
+          "id": "sa_intel_1",
+          "trigger": "time",
+          "time": 45.0,
+          "title_en": "TRAFFIC ADVISORY",
+          "title_fr": "AVIS TRAFIC",
+          "body_en": "Two neutral coasters transiting the central channel. Confirm target identity before launch.",
+          "body_fr": "Deux caboteurs neutres traversent le chenal central. Confirmez la nature des contacts avant de tirer."
+        },
+        {
+          "id": "sa_scope_1",
+          "trigger": "periscope",
+          "title_en": "ESM BRIEF",
+          "title_fr": "POINT ESM",
+          "body_en": "Raise the ESM mast to classify radar-emitting warships beyond visual range in dusk haze.",
+          "body_fr": "Hissez le mât ESM pour classer les navires de guerre dans la brume crépusculaire."
+        }
+      ],
+      "vessels": [
+        {
+          "kind": "Neutral",
+          "x": 0.5,
+          "y": 6.5,
+          "heading": 355.0,
+          "speed": 11.0,
+          "depth": 0.0
+        },
+        {
+          "kind": "Neutral",
+          "x": -1.8,
+          "y": 12.0,
+          "heading": 175.0,
+          "speed": 10.0,
+          "depth": 0.0
+        },
+        {
+          "kind": "Frigate",
+          "x": 1.5,
+          "y": 13.5,
+          "heading": 185.0,
+          "speed": 13.0,
+          "cruise_speed": 13.0,
+          "depth": 0.0,
+          "waypoints": [[1.5, 13.5], [-1.5, 9.0], [1.5, 4.5], [2.5, 9.5]]
+        },
+        {
+          "kind": "Kilo",
+          "x": -0.4,
+          "y": 15.0,
+          "heading": 180.0,
+          "speed": 7.0,
+          "cruise_speed": 7.0,
+          "depth": 300.0,
+          "waypoints": [[-0.4, 15.0], [0.8, 10.5], [-1.0, 7.0], [0.5, 12.0]]
+        }
+      ]
+    },
+    {
+      "id": "typhoon_hunt",
+      "title_en": "5. Typhoon Hunt",
+      "title_fr": "5. Chasse au Typhoon",
+      "area_en": "Barents Sea, Night",
+      "area_fr": "Mer de Barents, Nuit",
+      "orders_en": [
+        "A strategic Typhoon-class SSBN is patrolling under cover",
+        "of night, escorted by an Akula SSN and an ASW helicopter.",
+        "The Typhoon has a double hull and requires multiple hits.",
+        "Evade the helicopter's dipping sonar and sonobuoys."
+      ],
+      "orders_fr": [
+        "Un SNLE stratégique Typhoon patrouille de nuit, escorté",
+        "par un SNA Akula et un hélicoptère ASM.",
+        "Le Typhoon possède une double coque : il faudra plusieurs impacts.",
+        "Déjouez le sonar trempant et les bouées acoustiques de l'hélico."
+      ],
+      "objective_en": "Sink the Typhoon SSBN",
+      "objective_fr": "Couler le SNLE Typhoon",
+      "goal_kind": "Typhoon",
+      "goal_count": 1,
+      "environment": {
+        "clock_hours": 23.0,
+        "sea_state": 3,
+        "fog": 0.20,
+        "recommended_faction": "US_688",
+        "tags_en": ["NIGHT", "HELO", "TYPHOON"],
+        "tags_fr": ["NUIT", "HÉLO", "TYPHOON"],
+        "bathymetry": {
+          "preset": "barents_shelf",
+          "base_depth": 1500.0,
+          "layer_depth": 350.0,
+          "islands": [
+            {"x": 9.0, "y": 14.0, "r": 2.2, "name_en": "Kola Reef", "name_fr": "Récif de Kola"}
+          ],
+          "seamounts": [
+            {"x": 0.0, "y": 9.0, "r": 1.8, "peak_depth": 340.0}
+          ]
+        }
+      },
+      "radio_flashes": [
+        {
+          "id": "th_intel_1",
+          "trigger": "time",
+          "time": 50.0,
+          "title_en": "FLEET INTEL",
+          "title_fr": "RENSEIGNEMENT FLOTTE",
+          "body_en": "Typhoon operating deep at 600 ft. Expect ASW helicopter deploying sonobuoys in northern sector.",
+          "body_fr": "Le Typhoon évolue à 600 pieds. Un hélicoptère ASM déploie des bouées acoustiques au nord."
+        },
+        {
+          "id": "th_half_1",
+          "trigger": "periscope",
+          "title_en": "NIGHT OPS",
+          "title_fr": "OPS DE NUIT",
+          "body_en": "Low ambient light limits visual range. Rely on ESM, radar, or passive sonar below the thermal layer.",
+          "body_fr": "La nuit limite la portée optique. Privilégiez l'ESM ou le sonar passif sous la thermocline."
+        }
+      ],
+      "vessels": [
+        {
+          "kind": "Typhoon",
+          "x": 2.0,
+          "y": 15.0,
+          "heading": 240.0,
+          "speed": 10.0,
+          "cruise_speed": 10.0,
+          "depth": 600.0,
+          "waypoints": [[2.0, 15.0], [-6.0, 14.0], [-4.0, 18.0], [4.0, 17.0]]
+        },
+        {
+          "kind": "Akula",
+          "x": -2.0,
+          "y": 12.0,
+          "heading": 90.0,
+          "speed": 11.0,
+          "cruise_speed": 11.0,
+          "depth": 550.0,
+          "waypoints": [[-2.0, 12.0], [4.0, 11.0], [2.0, 16.0], [-4.0, 15.0]]
+        },
+        {
+          "kind": "Helicopter",
+          "x": 1.0,
+          "y": 11.0,
+          "heading": 200.0,
+          "speed": 75.0,
+          "cruise_speed": 75.0,
+          "depth": 0.0,
+          "waypoints": [[1.0, 11.0], [-4.0, 9.0], [-2.0, 15.0], [3.5, 13.0]]
+        }
+      ]
+    },
+    {
+      "id": "alfa_breakout",
+      "title_en": "6. Alfa Breakout",
+      "title_fr": "6. Percée de l'Alfa",
+      "area_en": "Skagerrak Approaches, Dawn",
+      "area_fr": "Approches du Skagerrak, Aube",
+      "orders_en": [
+        "Break through a heavy ASW screen guarding the coastal",
+        "pass in rough seas and dawn mist.",
+        "Sink both escort frigates while sparing neutral traffic.",
+        "Recommended boat: fast deep-diving K-123 Alfa (2000 ft)."
+      ],
+      "orders_fr": [
+        "Forcez le barrage ASM qui verrouille la passe côtière",
+        "dans une mer agitée et la brume de l'aube.",
+        "Coulez les deux frégates d'escorte en épargnant les neutres.",
+        "Bâtiment recommandé : K-123 Alfa (42 nd, 2000 pieds)."
+      ],
+      "objective_en": "Sink both frigates",
+      "objective_fr": "Couler les deux frégates",
+      "goal_kind": "Frigate",
+      "goal_count": 2,
+      "environment": {
+        "clock_hours": 5.8,
+        "sea_state": 4,
+        "fog": 0.45,
+        "recommended_faction": "USSR_ALFA",
+        "tags_en": ["ARCHIPELAGO", "FOG", "ALFA"],
+        "tags_fr": ["ARCHIPEL", "BRUME", "ALFA"],
+        "bathymetry": {
+          "preset": "archipelago",
+          "base_depth": 2200.0,
+          "layer_depth": 320.0,
+          "islands": [
+            {"x": -6.5, "y": 9.5, "r": 2.0, "name_en": "West Skerry", "name_fr": "Écueil Ouest"},
+            {"x": 6.5, "y": 10.5, "r": 2.1, "name_en": "East Skerry", "name_fr": "Écueil Est"}
+          ],
+          "seamounts": [
+            {"x": 0.5, "y": 7.0, "r": 1.5, "peak_depth": 360.0}
+          ]
+        }
+      },
+      "radio_flashes": [
+        {
+          "id": "ab_intel_1",
+          "trigger": "time",
+          "time": 40.0,
+          "title_en": "NORTHERN FLEET",
+          "title_fr": "FLOTTE DU NORD",
+          "body_en": "Two frigates and an ASW helicopter patrol the narrows. Use deep speed bursts only to evade incoming torpedoes.",
+          "body_fr": "Deux frégates et un hélicoptère patrouillent la passe. Utilisez vos pointes en grande profondeur pour semer les torpilles."
+        },
+        {
+          "id": "ab_half_1",
+          "trigger": "half_goal",
+          "title_en": "BREAKOUT FLASH",
+          "title_fr": "FLASH PERCÉE",
+          "body_en": "First frigate eliminated. Neutral coaster reported south of East Skerry — verify before firing.",
+          "body_fr": "Première frégate détruite. Un caboteur neutre croise au sud d'Écueil Est : vérifiez avant tir."
+        }
+      ],
+      "vessels": [
+        {
+          "kind": "Frigate",
+          "x": -2.5,
+          "y": 12.0,
+          "heading": 140.0,
+          "speed": 14.0,
+          "cruise_speed": 14.0,
+          "depth": 0.0,
+          "waypoints": [[-2.5, 12.0], [2.5, 10.0], [1.5, 5.5], [-2.5, 7.5]]
+        },
+        {
+          "kind": "Frigate",
+          "x": 3.0,
+          "y": 14.5,
+          "heading": 210.0,
+          "speed": 14.0,
+          "cruise_speed": 14.0,
+          "depth": 0.0,
+          "waypoints": [[3.0, 14.5], [-2.0, 14.0], [-1.0, 9.0], [3.0, 10.0]]
+        },
+        {
+          "kind": "Helicopter",
+          "x": 0.0,
+          "y": 13.0,
+          "heading": 180.0,
+          "speed": 80.0,
+          "cruise_speed": 80.0,
+          "depth": 0.0,
+          "waypoints": [[0.0, 13.0], [3.5, 8.0], [-3.0, 8.0], [0.0, 15.0]]
+        },
+        {
+          "kind": "Neutral",
+          "x": 1.0,
+          "y": 6.0,
+          "heading": 30.0,
+          "speed": 10.0,
+          "depth": 0.0
+        },
+        {
+          "kind": "Freighter",
+          "x": -1.5,
+          "y": 16.5,
+          "heading": 90.0,
+          "speed": 10.0,
+          "depth": 0.0
+        }
+      ]
+    }
+  ]
+}

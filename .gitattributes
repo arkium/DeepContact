@@ -1,0 +1,2 @@
+# Normalise les fins de ligne en LF pour tous les fichiers texte (convention Godot).
+* text=auto eol=lf
